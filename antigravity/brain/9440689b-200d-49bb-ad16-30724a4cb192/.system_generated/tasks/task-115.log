@@ -1,0 +1,4 @@
+--- Testing columns for products ---
+Valid columns for products : amount, validity
+--- Testing columns for destinations ---
+Valid columns for destinations : destination_id, destination_name, is_active
